@@ -1,5 +1,5 @@
 {
-  "case_count": 17,
+  "case_count": 25,
   "cases": [
     {
       "content_category": "Fashion Editorial",
@@ -22,6 +22,39 @@
       "raw_model": "GPT Image 2.6",
       "source_path": "cases/badminton-sportswear-campaign-poster.md",
       "title": "Badminton Sportswear Campaign Poster"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Winter fashion editorial",
+      "filename": "black-fur-coat-winter-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-6",
+      "product_category": "Outerwear",
+      "raw_model": "GPT Image 2.6",
+      "source_path": "cases/black-fur-coat-winter-editorial.md",
+      "title": "Black Fur Coat Winter Editorial"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Avant-garde couture fashion editorial",
+      "filename": "crimson-velvet-couture-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-6",
+      "product_category": "Mixed Fashion",
+      "raw_model": "GPT Image 2.6",
+      "source_path": "cases/crimson-velvet-couture-fashion-editorial.md",
+      "title": "Crimson Velvet Couture Fashion Editorial"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Footwear product campaign",
+      "filename": "futuristic-comfort-clog-product-advertisement.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-6",
+      "product_category": "Shoes",
+      "raw_model": "GPT Image 2.6",
+      "source_path": "cases/futuristic-comfort-clog-product-advertisement.md",
+      "title": "Futuristic Comfort Clog Product Advertisement"
     },
     {
       "content_category": "Virtual Try-On",
@@ -79,6 +112,17 @@
       "title": "Identity-Preserved Outfit Editing"
     },
     {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Winter fashion editorial portrait",
+      "filename": "ivory-lace-gown-winter-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-6",
+      "product_category": "Dress",
+      "raw_model": "GPT Image 2.6",
+      "source_path": "cases/ivory-lace-gown-winter-fashion-editorial.md",
+      "title": "Ivory Lace Gown Winter Fashion Editorial"
+    },
+    {
       "content_category": "Campaign Poster",
       "fashion_use_case": "Fashion editorial magazine cover",
       "filename": "korean-fashion-magazine-cover-editorial.md",
@@ -112,6 +156,17 @@
       "title": "Photorealistic Shoe Product Render"
     },
     {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Winter fashion editorial portrait",
+      "filename": "russian-winter-fur-coat-fashion-editorial.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-6",
+      "product_category": "Outerwear",
+      "raw_model": "GPT Image 2.6",
+      "source_path": "cases/russian-winter-fur-coat-fashion-editorial.md",
+      "title": "Russian Winter Fur Coat Fashion Editorial"
+    },
+    {
       "content_category": "Outfit Editing",
       "fashion_use_case": "Garment recoloring with fabric-detail preservation",
       "filename": "sage-green-garment-recolor-edit.md",
@@ -121,6 +176,17 @@
       "raw_model": "GPT Image 2.6",
       "source_path": "cases/sage-green-garment-recolor-edit.md",
       "title": "Sage Green Garment Recolor Edit"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Christmas fashion campaign editorial",
+      "filename": "santa-suit-christmas-fashion-campaign.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-6",
+      "product_category": "Full Outfit",
+      "raw_model": "GPT Image 2.6",
+      "source_path": "cases/santa-suit-christmas-fashion-campaign.md",
+      "title": "Santa Suit Christmas Fashion Campaign"
     },
     {
       "content_category": "Outfit Editing",
@@ -176,6 +242,28 @@
       "raw_model": "GPT Image 2.6",
       "source_path": "cases/wardrobe-deconstruction-style-profile-collage.md",
       "title": "Wardrobe Deconstruction Style Profile Collage"
+    },
+    {
+      "content_category": "Fashion Editorial",
+      "fashion_use_case": "Luxury fashion campaign editorial",
+      "filename": "white-streetwear-luxury-fashion-campaign.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-6",
+      "product_category": "Mixed Fashion",
+      "raw_model": "GPT Image 2.6",
+      "source_path": "cases/white-streetwear-luxury-fashion-campaign.md",
+      "title": "White Streetwear Luxury Fashion Campaign"
+    },
+    {
+      "content_category": "Campaign Poster",
+      "fashion_use_case": "Men's winter streetwear editorial and campaign poster",
+      "filename": "winter-streetwear-fashion-campaign-poster.md",
+      "media_type": "Image",
+      "normalized_model_key": "gpt-image-2-6",
+      "product_category": "Streetwear",
+      "raw_model": "GPT Image 2.6",
+      "source_path": "cases/winter-streetwear-fashion-campaign-poster.md",
+      "title": "Winter Streetwear Fashion Campaign Poster"
     },
     {
       "content_category": "Campaign Poster",

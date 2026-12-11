@@ -41,10 +41,10 @@ GPT Image 2.6 is an AI image generation model. In fashion workflows, it can supp
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 17 |
-| Image Prompts | 17 |
-| Product Categories | 7 |
-| Fashion Use Cases | 17 |
+| Total Prompts | 25 |
+| Image Prompts | 25 |
+| Product Categories | 9 |
+| Fashion Use Cases | 24 |
 
 ## ✨ Fashion Prompt Examples
 
@@ -137,7 +137,135 @@ Feature a female professional badminton athlete casually reclining across the cu
 
 ---
 
-### No. 3: Garment-Preserved Virtual Try-On
+### No. 3: Black Fur Coat Winter Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYGyPUNasAAvUBT.jpg" width="460" alt="Black Fur Coat Winter Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Outerwear · Winter fashion editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create an ultra-realistic winter fashion photograph of an elegant adult woman standing on a snow-covered road surrounded by tall, dense evergreen pine trees heavily covered in fresh snow. She wears a luxurious oversized black fur coat with a matching fluffy black fur hat, paired with fitted black leggings. Her long, dark brown hair falls naturally over her shoulders, with a few loose strands framing her face.
+
+She stands confidently in the middle of the snowy road, gently holding the front of her coat with one hand while looking directly at the camera with a subtle, natural expression. Her makeup is soft and elegant, with defined eyes and natural nude-pink lips.
+
+Gentle snowfall fills the scene, with delicate snowflakes visible against her dark outfit. The road stretches into the distance, creating beautiful depth and perspective, while the snow-covered pine forest forms a breathtaking winter backdrop. Soft, overcast daylight, cool winter tones, realistic skin texture, detailed fur fab
+```
+...
+
+**[View full prompt →](./cases/black-fur-coat-winter-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.6
+- **Media Type:** Image
+- **Fashion Use Case:** Winter fashion editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Outerwear
+- **Creator:** Saul Goodman (@Goodmanprotocol)
+- **Source:** [View original source](https://x.com/Goodmanprotocol/status/2126176487686787167)
+
+---
+
+### No. 4: Crimson Velvet Couture Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HZABkJMXAAAeD0O.jpg" width="460" alt="Crimson Velvet Couture Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Avant-garde couture fashion editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+Theme:
+Crimson Floral Avant-Garde. A sophisticated fashion study focusing on botanical sculpture and golden hour warmth in a high-end minimalist setting.
+
+Composition · Camera:
+Vertical 4:5 portrait framing utilizes an 85mm prime lens. This creates a shallow focus plane with creamy bokeh transitions for a professional high-fashion look.
+
+Background · Light:
+Clean white luxury studio features soft architectural tailored lines. Large softbox key lights combine with warm golden hour rays for velvet shadow quality and directional glow.
+
+Texture · Style:
+Editorial rendering showcases micro-pore skin detail and vellus hair. Sharp contrast exists between matte silk velvet petals and refractive transparent acrylic straps with ray-traced reflections.
+
+Subject:
+A 24-year-old Latina model with a slender and toned physique. She is positioned in a forward-leaning dynamic stance with a delicate botanical hand tattoo visible on her inner forearm.
+
+Person · Expression:
+Her face features chiseled cheek
+```
+...
+
+**[View full prompt →](./cases/crimson-velvet-couture-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.6
+- **Media Type:** Image
+- **Fashion Use Case:** Avant-garde couture fashion editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Mixed Fashion
+- **Creator:** Dominus Pellissier (@iamdomprompt)
+- **Source:** [View original source](https://x.com/iamdomprompt/status/2130204348814700605)
+
+---
+
+### No. 5: Futuristic Comfort Clog Product Advertisement
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYGDwLba8AAO28B.jpg" width="460" alt="Futuristic Comfort Clog Product Advertisement">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Shoes · Footwear product campaign · Image.
+
+#### 💬 Prompt Preview
+
+```
+:
+
+Hyper-realistic premium product advertisement: an oversized futuristic comfort clog sits on a smooth glossy reflective floor. A modern model in soft neutral-toned athleisure (off-white / beige) leans casually against the giant shoe with a relaxed, confident posture.
+Backdrop: clean gradient flowing from soft sky blue into subtle lavender, with massive bold sans-serif typography reading "STEP INTO EASE" stretched vertically, partially tucked behind the subject.
+Lighting: high-end studio lighting, soft highlights, gentle floor reflections, and a subtle rim light tracing the model and the product for depth.
+Composition: editorial magazine layout, subject perfectly centered, generous negative space, luxury campaign mood.
+Small minimal copy at the bottom: "Designed for all-day comfort. Made to move with you."
+Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper-realistic, premium commercial photography, 8K, razor-sharp detail.
+
+#Athleisure #ComfortStyle #GPTIm
+```
+...
+
+**[View full prompt →](./cases/futuristic-comfort-clog-product-advertisement.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.6
+- **Media Type:** Image
+- **Fashion Use Case:** Footwear product campaign
+- **Content Category:** Campaign Poster
+- **Product Category:** Shoes
+- **Creator:** ZDuo.MoreAi (@ZDuo_MoreAi)
+- **Source:** [View original source](https://x.com/ZDuo_MoreAi/status/2126621875061031055)
+
+---
+
+### No. 6: Garment-Preserved Virtual Try-On
 
 #### 🖼️ Result Preview
 
@@ -169,7 +297,7 @@ Dress the person in IMG_1 in the garment from IMG_2. Keep the person's face, hai
 
 ---
 
-### No. 4: Garment Wrinkle Removal Product Editing
+### No. 7: Garment Wrinkle Removal Product Editing
 
 #### 🖼️ Result Preview
 
@@ -201,7 +329,7 @@ Smooth out the creases and wrinkles in the marked area as if the garment had bee
 
 ---
 
-### No. 5: Ghost Mannequin to Street Fashion Editorial
+### No. 8: Ghost Mannequin to Street Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -233,7 +361,7 @@ Show the garment in this photo worn by a tall female model walking on a European
 
 ---
 
-### No. 6: Graphic T-Shirt Streetwear Campaign Poster
+### No. 9: Graphic T-Shirt Streetwear Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -280,7 +408,7 @@ Display the
 
 ---
 
-### No. 7: Identity-Preserved Outfit Editing
+### No. 10: Identity-Preserved Outfit Editing
 
 #### 🖼️ Result Preview
 
@@ -312,7 +440,46 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 
 ---
 
-### No. 8: Korean Fashion Magazine Cover Editorial
+### No. 11: Ivory Lace Gown Winter Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYN90X7bQAA-Zfo.jpg" width="460" alt="Ivory Lace Gown Winter Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Dress · Winter fashion editorial portrait · Image.
+
+#### 💬 Prompt Preview
+
+```
+Create an ultra-realistic, cinematic winter fashion editorial portrait of a beautiful adult woman sitting gracefully on a snow-covered rock beside a dramatic frozen waterfall.
+
+SUBJECT & APPEARANCE:
+A young adult woman with long, voluminous, naturally wavy chestnut-brown hair featuring subtle caramel highlights. Her hair falls loosely over her shoulders and down her back, with soft windswept strands framing her face. Delicate facial features, naturally defined eyebrows, green-hazel eyes, subtle natural makeup, soft pink lips, and a calm, captivating expression. She gazes directly into the camera with understated elegance.
+
+WARDROBE & STYLING:
+An exquisite ivory-white, off-shoulder lace gown with intricate floral embroidery, delicate translucent fabric, sheer long bell sleeves, and romantic lace detailing throughout. The fitted bodice features an elegant sweetheart neckline. The flowing dress drapes naturally over her legs and the snow-covered rock, creating beautiful layers of sheer em
+```
+...
+
+**[View full prompt →](./cases/ivory-lace-gown-winter-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.6
+- **Media Type:** Image
+- **Fashion Use Case:** Winter fashion editorial portrait
+- **Content Category:** Fashion Editorial
+- **Product Category:** Dress
+- **Creator:** Saul Goodman (@Goodmanprotocol)
+- **Source:** [View original source](https://x.com/Goodmanprotocol/status/2126681800462459224)
+
+---
+
+### No. 12: Korean Fashion Magazine Cover Editorial
 
 #### 🖼️ Result Preview
 
@@ -359,7 +526,7 @@ Place the model in a visually captivating real-
 
 ---
 
-### No. 9: Mustard Cardigan Street Style Try-On
+### No. 13: Mustard Cardigan Street Style Try-On
 
 #### 🖼️ Result Preview
 
@@ -394,7 +561,7 @@ Candid street-style photograph, 50mm, eye-level, shallow depth of field, natural
 
 ---
 
-### No. 10: Photorealistic Shoe Product Render
+### No. 14: Photorealistic Shoe Product Render
 
 #### 🖼️ Result Preview
 
@@ -426,7 +593,51 @@ Turn this pencil sketch into a photorealistic product render. Follow the sketch'
 
 ---
 
-### No. 11: Sage Green Garment Recolor Edit
+### No. 15: Russian Winter Fur Coat Fashion Editorial
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYIl6RhbYAEUKmA.jpg" width="460" alt="Russian Winter Fur Coat Fashion Editorial">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Outerwear · Winter fashion editorial portrait · Image.
+
+#### 💬 Prompt Preview
+
+```
+LUXURY RUSSIAN WINTER FASHION PORTRAIT | RED SQUARE, MOSCOW
+
+Create an ultra-realistic winter fashion photograph of an elegant young adult woman standing in Red Square, Moscow, during a cold winter evening.
+
+OUTFIT:
+She wears an oversized, luxurious brown fur coat with rich, realistic fur texture and a large black Russian ushanka fur hat featuring a small traditional red star emblem. Her hands are covered in oversized matching brown fur mittens, with one mitten gently raised near her lips, creating a cozy, sophisticated winter pose.
+
+APPEARANCE:
+Blonde hair falling naturally around her face, delicate facial features, subtle natural makeup, softly flushed cheeks, and a calm, thoughtful expression. She gazes slightly to the side, away from the camera.
+
+BACKGROUND:
+The iconic Moscow Kremlin walls and Spasskaya Tower are clearly visible behind her, illuminated by warm golden architectural lighting. Deep lavender-blue winter twilight sky, subtle falling snowflakes, and a snow-covered Red Sq
+```
+...
+
+**[View full prompt →](./cases/russian-winter-fur-coat-fashion-editorial.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.6
+- **Media Type:** Image
+- **Fashion Use Case:** Winter fashion editorial portrait
+- **Content Category:** Fashion Editorial
+- **Product Category:** Outerwear
+- **Creator:** Saul Goodman (@Goodmanprotocol)
+- **Source:** [View original source](https://x.com/Goodmanprotocol/status/2126303668983238817)
+
+---
+
+### No. 16: Sage Green Garment Recolor Edit
 
 #### 🖼️ Result Preview
 
@@ -458,7 +669,54 @@ Change the color of the garment in the marked area to sage green. Keep the fabri
 
 ---
 
-### No. 12: Silk Fabric Texture Upgrade
+### No. 17: Santa Suit Christmas Fashion Campaign
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HYb1-wwaAAAVBf7.jpg" width="460" alt="Santa Suit Christmas Fashion Campaign">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Full Outfit · Christmas fashion campaign editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+CINEMATIC CHRISTMAS FASHION EDITORIAL | UNIVERSAL EDITION
+
+Create an ultra-realistic, high-end Christmas fashion campaign using the uploaded reference photographs of the person.
+
+1. SUBJECT & IDENTITY PRESERVATION
+
+Use the uploaded photograph as the exact identity reference for the main subject. Preserve their original facial features, face shape, skin tone, hairstyle, facial hair (if present), and natural proportions. Maintain strong facial resemblance and identity consistency. Do not redesign or replace the person's appearance.
+
+2. CHRISTMAS OUTFIT & STYLING
+
+Dress the subject in a luxurious deep-red velvet Santa Claus outfit featuring thick white faux-fur trimming, a matching Santa hat, a stylish black leather belt, and clean white sneakers. Add sleek black rectangular sunglasses for a cool, contemporary streetwear aesthetic.
+
+3. POSE & EXPRESSION
+
+Position the subject standing confidently with arms crossed, chin slightly raised, and a relaxed, charismatic expression. Create a power
+```
+...
+
+**[View full prompt →](./cases/santa-suit-christmas-fashion-campaign.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.6
+- **Media Type:** Image
+- **Fashion Use Case:** Christmas fashion campaign editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Full Outfit
+- **Creator:** Saul Goodman (@Goodmanprotocol)
+- **Source:** [View original source](https://x.com/Goodmanprotocol/status/2127658354726346846)
+
+---
+
+### No. 18: Silk Fabric Texture Upgrade
 
 #### 🖼️ Result Preview
 
@@ -490,7 +748,7 @@ Change the fabric of the garment in the marked area to heavy, lustrous mulberry 
 
 ---
 
-### No. 13: Summer Outfit Fashion Editorial
+### No. 19: Summer Outfit Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -535,7 +793,7 @@ Explore two complementary summer environments:
 
 ---
 
-### No. 14: Wallet Overhead Flat Lay Product Photo
+### No. 20: Wallet Overhead Flat Lay Product Photo
 
 #### 🖼️ Result Preview
 
@@ -567,7 +825,7 @@ Keep the product exactly as it is, including its shape, stitching, colors and an
 
 ---
 
-### No. 15: Wallet Three-Quarter E-Commerce Product Photo
+### No. 21: Wallet Three-Quarter E-Commerce Product Photo
 
 #### 🖼️ Result Preview
 
@@ -599,7 +857,7 @@ Keep the product's design, colors, materials and logo exactly as they are. Show 
 
 ---
 
-### No. 16: Wardrobe Deconstruction Style Profile Collage
+### No. 22: Wardrobe Deconstruction Style Profile Collage
 
 #### 🖼️ Result Preview
 
@@ -645,7 +903,97 @@ Act as a professional fashion archivist and technical designer. Given an uploade
 
 ---
 
-### No. 17: Youth Streetwear Campaign Ad
+### No. 23: White Streetwear Luxury Fashion Campaign
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HZBV-1Ga8AAshuV.jpg" width="460" alt="White Streetwear Luxury Fashion Campaign">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Mixed Fashion · Luxury fashion campaign editorial · Image.
+
+#### 💬 Prompt Preview
+
+```
+-Create an extraordinary, world-class LUXURY FASHION CAMPAIGN featuring the EXACT SAME WOMAN from the reference photograph.
+
+THE CREATIVE VISION:
+Imagine a multimillion-dollar campaign for an exclusive European luxury fashion house. The photograph must look like a genuine photograph captured by a legendary fashion photographer, not an AI-generated image.
+
+FACE IDENTITY — NON-NEGOTIABLE:
+Preserve her exact original face. Maintain her original facial structure, eyes, eyebrows, nose, lips, jawline, skin tone and natural facial proportions. Keep her beautiful dark eyes, signature sleek black ponytail and recognizable facial identity. No face replacement, no beautification that changes her appearance, no artificial skin.
+
+THE SIGNATURE POSE:
+A striking full-body standing editorial pose.
+She stands confidently in a sophisticated three-quarter position, one leg slightly forward, weight naturally balanced. Both arms relaxed down alongside her body, hands naturally visible and elegantly positio
+```
+...
+
+**[View full prompt →](./cases/white-streetwear-luxury-fashion-campaign.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.6
+- **Media Type:** Image
+- **Fashion Use Case:** Luxury fashion campaign editorial
+- **Content Category:** Fashion Editorial
+- **Product Category:** Mixed Fashion
+- **Creator:** Aaqib ali (@AaqibVx)
+- **Source:** [View original source](https://x.com/AaqibVx/status/2130297195756912669)
+
+---
+
+### No. 24: Winter Streetwear Fashion Campaign Poster
+
+#### 🖼️ Result Preview
+
+<div align="center">
+<img src="https://pbs.twimg.com/media/HY82isWXoAEmjF8.jpg" width="460" alt="Winter Streetwear Fashion Campaign Poster">
+</div>
+
+#### 📝 About This Case
+
+A curated AI fashion prompt for Streetwear · Men's winter streetwear editorial and campaign poster · Image.
+
+#### 💬 Prompt Preview
+
+```
+Use my uploaded photograph as the ONLY facial identity and appearance reference. Create an ultra-realistic, high-end men's fashion editorial photograph inspired by the reference image, combining luxury winter streetwear photography with bold, contemporary graphic design.
+
+- Preserve my exact facial identity, facial structure, skin tone, eyes, nose, lips, ears, and natural facial proportions.
+- Maintain my natural age and realistic skin texture.
+- Do not beautify, reshape, retouch excessively, or change my identity.
+- Keep my hairstyle natural and consistent with my reference photograph.
+- The final subject must clearly look like the same person in my uploaded photograph.
+
+Dress me in a premium oversized winter streetwear outfit:
+
+- Long, oversized black wool overcoat with a luxurious structured silhouette.
+- Cream-colored textured knitted sweater underneath.
+- Relaxed-fit black wide-leg tailored trousers.
+- Black-and-white premium low-top sneakers.
+- Dark charcoal or black knitted bean
+```
+...
+
+**[View full prompt →](./cases/winter-streetwear-fashion-campaign-poster.md)**
+
+#### 🏷️ Details
+
+- **Model:** GPT Image 2.6
+- **Media Type:** Image
+- **Fashion Use Case:** Men's winter streetwear editorial and campaign poster
+- **Content Category:** Campaign Poster
+- **Product Category:** Streetwear
+- **Creator:** Abkr Sadiq | AI (@abs_crea8or)
+- **Source:** [View original source](https://x.com/abs_crea8or/status/2129981136222695575)
+
+---
+
+### No. 25: Youth Streetwear Campaign Ad
 
 #### 🖼️ Result Preview
 

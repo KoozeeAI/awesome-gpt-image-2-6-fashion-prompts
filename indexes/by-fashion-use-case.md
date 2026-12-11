@@ -12,9 +12,17 @@ Explore prompts by their intended fashion use case.
 
 - [Silk Fabric Texture Upgrade](../cases/silk-fabric-texture-upgrade.md)
 
+### Avant-garde couture fashion editorial (1)
+
+- [Crimson Velvet Couture Fashion Editorial](../cases/crimson-velvet-couture-fashion-editorial.md)
+
 ### Avant-garde sportswear advertising campaign (1)
 
 - [Badminton Sportswear Campaign Poster](../cases/badminton-sportswear-campaign-poster.md)
+
+### Christmas fashion campaign editorial (1)
+
+- [Santa Suit Christmas Fashion Campaign](../cases/santa-suit-christmas-fashion-campaign.md)
 
 ### Fashion Editorial magazine cover (1)
 
@@ -23,6 +31,10 @@ Explore prompts by their intended fashion use case.
 ### Fashion editorial magazine cover (1)
 
 - [Korean Fashion Magazine Cover Editorial](../cases/korean-fashion-magazine-cover-editorial.md)
+
+### Footwear product campaign (1)
+
+- [Futuristic Comfort Clog Product Advertisement](../cases/futuristic-comfort-clog-product-advertisement.md)
 
 ### Footwear product rendering (1)
 
@@ -43,6 +55,14 @@ Explore prompts by their intended fashion use case.
 ### Garment retouching (1)
 
 - [Garment Wrinkle Removal Product Editing](../cases/garment-wrinkle-removal-product-editing.md)
+
+### Luxury fashion campaign editorial (1)
+
+- [White Streetwear Luxury Fashion Campaign](../cases/white-streetwear-luxury-fashion-campaign.md)
+
+### Men's winter streetwear editorial and campaign poster (1)
+
+- [Winter Streetwear Fashion Campaign Poster](../cases/winter-streetwear-fashion-campaign-poster.md)
 
 ### Streetwear fashion campaign (1)
 
@@ -71,3 +91,12 @@ Explore prompts by their intended fashion use case.
 ### Wardrobe deconstruction and fashion style profile (1)
 
 - [Wardrobe Deconstruction Style Profile Collage](../cases/wardrobe-deconstruction-style-profile-collage.md)
+
+### Winter fashion editorial (1)
+
+- [Black Fur Coat Winter Editorial](../cases/black-fur-coat-winter-editorial.md)
+
+### Winter fashion editorial portrait (2)
+
+- [Ivory Lace Gown Winter Fashion Editorial](../cases/ivory-lace-gown-winter-fashion-editorial.md)
+- [Russian Winter Fur Coat Fashion Editorial](../cases/russian-winter-fur-coat-fashion-editorial.md)
