@@ -41,10 +41,10 @@ GPT Image 2.6 is an AI image generation model. In fashion workflows, it can supp
 
 | Metric | Count |
 | --- | ---: |
-| Total Prompts | 25 |
-| Image Prompts | 25 |
+| Total Prompts | 24 |
+| Image Prompts | 24 |
 | Product Categories | 9 |
-| Fashion Use Cases | 24 |
+| Fashion Use Cases | 23 |
 
 ## ✨ Fashion Prompt Examples
 
@@ -174,56 +174,7 @@ Gentle snowfall fills the scene, with delicate snowflakes visible against her da
 
 ---
 
-### No. 4: Crimson Velvet Couture Fashion Editorial
-
-#### 🖼️ Result Preview
-
-<div align="center">
-<img src="https://pbs.twimg.com/media/HZABkJMXAAAeD0O.jpg" width="460" alt="Crimson Velvet Couture Fashion Editorial">
-</div>
-
-#### 📝 About This Case
-
-A curated AI fashion prompt for Mixed Fashion · Avant-garde couture fashion editorial · Image.
-
-#### 💬 Prompt Preview
-
-```
-Theme:
-Crimson Floral Avant-Garde. A sophisticated fashion study focusing on botanical sculpture and golden hour warmth in a high-end minimalist setting.
-
-Composition · Camera:
-Vertical 4:5 portrait framing utilizes an 85mm prime lens. This creates a shallow focus plane with creamy bokeh transitions for a professional high-fashion look.
-
-Background · Light:
-Clean white luxury studio features soft architectural tailored lines. Large softbox key lights combine with warm golden hour rays for velvet shadow quality and directional glow.
-
-Texture · Style:
-Editorial rendering showcases micro-pore skin detail and vellus hair. Sharp contrast exists between matte silk velvet petals and refractive transparent acrylic straps with ray-traced reflections.
-
-Subject:
-A 24-year-old Latina model with a slender and toned physique. She is positioned in a forward-leaning dynamic stance with a delicate botanical hand tattoo visible on her inner forearm.
-
-Person · Expression:
-Her face features chiseled cheek
-```
-...
-
-**[View full prompt →](./cases/crimson-velvet-couture-fashion-editorial.md)**
-
-#### 🏷️ Details
-
-- **Model:** GPT Image 2.6
-- **Media Type:** Image
-- **Fashion Use Case:** Avant-garde couture fashion editorial
-- **Content Category:** Fashion Editorial
-- **Product Category:** Mixed Fashion
-- **Creator:** Dominus Pellissier (@iamdomprompt)
-- **Source:** [View original source](https://x.com/iamdomprompt/status/2130204348814700605)
-
----
-
-### No. 5: Futuristic Comfort Clog Product Advertisement
+### No. 4: Futuristic Comfort Clog Product Advertisement
 
 #### 🖼️ Result Preview
 
@@ -265,7 +216,7 @@ Style: ultra-clean Apple-style minimalism crossed with a fashion campaign, hyper
 
 ---
 
-### No. 6: Garment-Preserved Virtual Try-On
+### No. 5: Garment-Preserved Virtual Try-On
 
 #### 🖼️ Result Preview
 
@@ -297,7 +248,7 @@ Dress the person in IMG_1 in the garment from IMG_2. Keep the person's face, hai
 
 ---
 
-### No. 7: Garment Wrinkle Removal Product Editing
+### No. 6: Garment Wrinkle Removal Product Editing
 
 #### 🖼️ Result Preview
 
@@ -329,7 +280,7 @@ Smooth out the creases and wrinkles in the marked area as if the garment had bee
 
 ---
 
-### No. 8: Ghost Mannequin to Street Fashion Editorial
+### No. 7: Ghost Mannequin to Street Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -361,7 +312,7 @@ Show the garment in this photo worn by a tall female model walking on a European
 
 ---
 
-### No. 9: Graphic T-Shirt Streetwear Campaign Poster
+### No. 8: Graphic T-Shirt Streetwear Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -408,7 +359,7 @@ Display the
 
 ---
 
-### No. 10: Identity-Preserved Outfit Editing
+### No. 9: Identity-Preserved Outfit Editing
 
 #### 🖼️ Result Preview
 
@@ -440,7 +391,7 @@ Edit the image to dress the woman using the provided clothing images. Do not cha
 
 ---
 
-### No. 11: Ivory Lace Gown Winter Fashion Editorial
+### No. 10: Ivory Lace Gown Winter Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -479,7 +430,7 @@ An exquisite ivory-white, off-shoulder lace gown with intricate floral embroider
 
 ---
 
-### No. 12: Korean Fashion Magazine Cover Editorial
+### No. 11: Korean Fashion Magazine Cover Editorial
 
 #### 🖼️ Result Preview
 
@@ -526,7 +477,7 @@ Place the model in a visually captivating real-
 
 ---
 
-### No. 13: Mustard Cardigan Street Style Try-On
+### No. 12: Mustard Cardigan Street Style Try-On
 
 #### 🖼️ Result Preview
 
@@ -561,7 +512,7 @@ Candid street-style photograph, 50mm, eye-level, shallow depth of field, natural
 
 ---
 
-### No. 14: Photorealistic Shoe Product Render
+### No. 13: Photorealistic Shoe Product Render
 
 #### 🖼️ Result Preview
 
@@ -593,7 +544,7 @@ Turn this pencil sketch into a photorealistic product render. Follow the sketch'
 
 ---
 
-### No. 15: Russian Winter Fur Coat Fashion Editorial
+### No. 14: Russian Winter Fur Coat Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -637,7 +588,7 @@ The iconic Moscow Kremlin walls and Spasskaya Tower are clearly visible behind h
 
 ---
 
-### No. 16: Sage Green Garment Recolor Edit
+### No. 15: Sage Green Garment Recolor Edit
 
 #### 🖼️ Result Preview
 
@@ -669,7 +620,7 @@ Change the color of the garment in the marked area to sage green. Keep the fabri
 
 ---
 
-### No. 17: Santa Suit Christmas Fashion Campaign
+### No. 16: Santa Suit Christmas Fashion Campaign
 
 #### 🖼️ Result Preview
 
@@ -716,7 +667,7 @@ Position the subject standing confidently with arms crossed, chin slightly raise
 
 ---
 
-### No. 18: Silk Fabric Texture Upgrade
+### No. 17: Silk Fabric Texture Upgrade
 
 #### 🖼️ Result Preview
 
@@ -748,7 +699,7 @@ Change the fabric of the garment in the marked area to heavy, lustrous mulberry 
 
 ---
 
-### No. 19: Summer Outfit Fashion Editorial
+### No. 18: Summer Outfit Fashion Editorial
 
 #### 🖼️ Result Preview
 
@@ -793,7 +744,7 @@ Explore two complementary summer environments:
 
 ---
 
-### No. 20: Wallet Overhead Flat Lay Product Photo
+### No. 19: Wallet Overhead Flat Lay Product Photo
 
 #### 🖼️ Result Preview
 
@@ -825,7 +776,7 @@ Keep the product exactly as it is, including its shape, stitching, colors and an
 
 ---
 
-### No. 21: Wallet Three-Quarter E-Commerce Product Photo
+### No. 20: Wallet Three-Quarter E-Commerce Product Photo
 
 #### 🖼️ Result Preview
 
@@ -857,7 +808,7 @@ Keep the product's design, colors, materials and logo exactly as they are. Show 
 
 ---
 
-### No. 22: Wardrobe Deconstruction Style Profile Collage
+### No. 21: Wardrobe Deconstruction Style Profile Collage
 
 #### 🖼️ Result Preview
 
@@ -903,7 +854,7 @@ Act as a professional fashion archivist and technical designer. Given an uploade
 
 ---
 
-### No. 23: White Streetwear Luxury Fashion Campaign
+### No. 22: White Streetwear Luxury Fashion Campaign
 
 #### 🖼️ Result Preview
 
@@ -946,7 +897,7 @@ She stands confidently in a sophisticated three-quarter position, one leg slight
 
 ---
 
-### No. 24: Winter Streetwear Fashion Campaign Poster
+### No. 23: Winter Streetwear Fashion Campaign Poster
 
 #### 🖼️ Result Preview
 
@@ -993,7 +944,7 @@ Dress me in a premium oversized winter streetwear outfit:
 
 ---
 
-### No. 25: Youth Streetwear Campaign Ad
+### No. 24: Youth Streetwear Campaign Ad
 
 #### 🖼️ Result Preview
 

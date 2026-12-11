@@ -12,10 +12,6 @@ Explore prompts by their intended fashion use case.
 
 - [Silk Fabric Texture Upgrade](../cases/silk-fabric-texture-upgrade.md)
 
-### Avant-garde couture fashion editorial (1)
-
-- [Crimson Velvet Couture Fashion Editorial](../cases/crimson-velvet-couture-fashion-editorial.md)
-
 ### Avant-garde sportswear advertising campaign (1)
 
 - [Badminton Sportswear Campaign Poster](../cases/badminton-sportswear-campaign-poster.md)

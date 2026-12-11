@@ -10,11 +10,10 @@ Explore prompts by their primary fashion output type.
 - [Wallet Overhead Flat Lay Product Photo](../cases/wallet-overhead-flat-lay-product-photo.md)
 - [Wallet Three-Quarter E-Commerce Product Photo](../cases/wallet-three-quarter-e-commerce-product-photo.md)
 
-### Fashion Editorial (10)
+### Fashion Editorial (9)
 
 - [Avant Garde Couture Architectural Editorial](../cases/avant-garde-couture-architectural-editorial.md)
 - [Black Fur Coat Winter Editorial](../cases/black-fur-coat-winter-editorial.md)
-- [Crimson Velvet Couture Fashion Editorial](../cases/crimson-velvet-couture-fashion-editorial.md)
 - [Ghost Mannequin to Street Fashion Editorial](../cases/ghost-mannequin-to-street-fashion-editorial.md)
 - [Ivory Lace Gown Winter Fashion Editorial](../cases/ivory-lace-gown-winter-fashion-editorial.md)
 - [Russian Winter Fur Coat Fashion Editorial](../cases/russian-winter-fur-coat-fashion-editorial.md)

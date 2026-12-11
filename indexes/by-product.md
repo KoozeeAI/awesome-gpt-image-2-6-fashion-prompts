@@ -40,10 +40,9 @@ Explore prompts by the fashion product featured in each case.
 - [Korean Fashion Magazine Cover Editorial](../cases/korean-fashion-magazine-cover-editorial.md)
 - [Santa Suit Christmas Fashion Campaign](../cases/santa-suit-christmas-fashion-campaign.md)
 
-### Mixed Fashion (5)
+### Mixed Fashion (4)
 
 - [Avant Garde Couture Architectural Editorial](../cases/avant-garde-couture-architectural-editorial.md)
-- [Crimson Velvet Couture Fashion Editorial](../cases/crimson-velvet-couture-fashion-editorial.md)
 - [Summer Outfit Fashion Editorial](../cases/summer-outfit-fashion-editorial.md)
 - [Wardrobe Deconstruction Style Profile Collage](../cases/wardrobe-deconstruction-style-profile-collage.md)
 - [White Streetwear Luxury Fashion Campaign](../cases/white-streetwear-luxury-fashion-campaign.md)
